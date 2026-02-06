@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>React Basics</title>
+  </head>
+  <body>
+    <div class="js-container"></div>
+    <div class="js-container2"></div>
+    <div class="js-container3"></div>
+
+    <!-- Local library -->
+    <script src="react-basics.js"></script>
+
+    <!-- External library -->
+    <!-- <script src="https://unpkg.com/supersimpledev@8.6.4/external-library.js"></script> -->
+    <script src="https://unpkg.com/supersimpledev@8.6.4/dayjs.js"></script>
+
+    <!-- Example script -->
+    <script>
+        console.log("Today is " + dayjs().format('MMMM D'))
+        console.log("Time is " + dayjs().format('HH:mm:ss'))
+    </script>
+
+    <script src="https://unpkg.com/supersimpledev/react.js"></script>
+    <script src="https://unpkg.com/supersimpledev/react-dom.js"></script>
+
+    <!-- Babel translates JSX into JS -->
+    <script src="https://unpkg.com/supersimpledev/babel.js"></script>
+    <script type="text/babel">
+        const container = document.querySelector('.js-container');
+        ReactDOM.createRoot(container).render('Welcome to SuperSimpleDev React Course');
+
+        const button = <button>jsx button</button>
+        const paragraph = <p>Some paragraph of text</p>
+        const div = 
+        (
+            <div>
+                <button>div button</button>
+                <p>Div's paragraph with eval: { 2 + 2 }</p>
+            </div>
+        )
+        const container2 = document.querySelector('.js-container2');
+        ReactDOM.createRoot(container2).render(div);
+
+        const container3 = document.querySelector('.js-container3');
+        var root3 = ReactDOM.createRoot(container3);
+        var interval = 1000;
+        setInterval(() => {
+            root3.render("Current time: " + dayjs().format('HH:mm:ss'));
+        }, interval);
+    </script>
+  </body>
+</html>

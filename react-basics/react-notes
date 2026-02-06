@@ -1,0 +1,44 @@
+Hooks
+
+Green
+useState
+The useState Hook is a built-in React function that allows you to add state variables to functional components. It is the fundamental way to manage data that changes over time and needs to be remembered across component re-renders. 
+
+Use Cases:
+Manage Form Input
+Toggle Visibility
+Dynamic Styles
+Counters
+
+Yellow
+useReducer
+The React useReducer hook is an alternative to useState for managing complex state logic in functional components. It centralizes state updates in a separate reducer function, making the code more predictable, maintainable, and easier to debug. 
+
+Use Cases:
+Multiple Related States
+Dependent States
+
+Green
+useEffect
+The useEffect Hook in React allows you to perform side effects in functional components, such as data fetching, subscriptions, or manually changing the DOM. It runs after the component renders and is a core part of synchronizing your component with external systems. 
+There are two types of Side Effects: Event Based Side Effect and Render Based Side Effect
+
+When not to use useEffect:
+Do not use Event Based Side Effect, instead do it in event handler
+Do not use Render Based Side Effect, instead use a tool like React Query or Next.js
+
+When to use?
+Ideal for syncing your React code with browser API
+
+useRef
+The useRef hook in React provides a way to persist mutable values across component renders without causing a re-render. It is a powerful "escape hatch" for managing values that are not directly used in the UI's render output, such as DOM elements or timers. 
+
+Use Cases:
+Store Value
+Access DOM Element
+
+useMemo and useCallback
+
+useContext
+
+useTransition
